@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nagulesh S | Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <noscript><style>#intro-overlay{display:none!important}</style></noscript>
+</head>
+
+<body>
+  <div id="intro-overlay" aria-hidden="true">
+    <div class="intro-half intro-left">
+      <span class="intro-letter intro-n">N</span>
+    </div>
+    <div class="intro-half intro-right">
+      <span class="intro-letter intro-s">S</span>
+    </div>
+    <div class="intro-seam"></div>
+  </div>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <div id="cursor-glow" aria-hidden="true"></div>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div class="bg-orbs" aria-hidden="true">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <header>
+    <nav class="wrap">
+      <a class="logo" href="#home">NS</a>
+      <button id="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <div id="links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section id="home" class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow hero-stagger"><span class="status-dot" aria-hidden="true"></span>HELLO, WORLD / WHERE IDEAS MEET CODE</p>
+        <h1 class="hero-stagger">I'm <span>Nagulesh S</span></h1>
+        <h2 id="typing" class="hero-stagger">Aspiring Software Engineer</h2>
+        <p class="hero-stagger">Information Technology student exploring software development, problem solving and
+          building useful web applications.</p>
+        <div class="actions hero-stagger">
+          <a class="btn magnetic" href="#projects">Explore my work <span class="arrow" aria-hidden="true">↗</span></a>
+          <a class="btn secondary magnetic" href="#contact">Get in touch</a>
+        </div>
+      </div>
+
+      <div class="terminal hero-stagger" aria-hidden="true">
+        <div class="terminal-scan" aria-hidden="true"></div>
+        <div class="dots">
+          <span class="dot">●</span>
+          <span class="dot">●</span>
+          <span class="dot">●</span>
+        </div>
+        <pre><code><span class="code-line"><span>class</span> Developer:</span>
+<span class="code-line">    name = "Nagulesh S"</span>
+<span class="code-line">    focus = "Software Engineering"</span>
+<span class="code-line">    mindset = "Keep learning"</span>
+<span class="code-line"></span>
+<span class="code-line">    <span>def</span> build(self):</span>
+<span class="code-line">        return "Ideas into code"<span class="term-cursor"></span></span></code></pre>
+      </div>
+    </section>
+
+    <section id="about">
+      <p class="eyebrow">01 / ABOUT</p>
+      <h2>Learning by building.</h2>
+      <p>I am pursuing a B.Tech in Information Technology at Kalasalingam Academy of Research and Education. I am
+        interested in software engineering, web development and solving programming challenges. I am seeking an
+        internship where I can learn from experienced engineers and contribute to real projects.</p>
+    </section>
+
+    <section id="skills">
+      <p class="eyebrow">02 / SKILLS</p>
+      <h2>My technical toolkit</h2>
+      <p>Technologies and concepts I am learning and practicing.</p>
+      <div class="grid">
+        <article>
+          <h3>Python</h3>
+          <p>Programming &amp; problem solving</p>
+        </article>
+        <article>
+          <h3>MySQL</h3>
+          <p>Relational database fundamentals</p>
+        </article>
+        <article>
+          <h3>HTML / CSS / JS</h3>
+          <p>Web interfaces</p>
+        </article>
+        <article>
+          <h3>Node.js / Express</h3>
+          <p>Backend development practice</p>
+        </article>
+        <article>
+          <h3>OOP</h3>
+          <p>Classes and objects</p>
+        </article>
+        <article>
+          <h3>DSA</h3>
+          <p>Arrays, strings and algorithms</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects">
+      <p class="eyebrow">03 / PROJECTS</p>
+      <h2>Selected work &amp; practice</h2>
+      <div class="grid projects">
+        <article>
+          <small>01 / IOT &amp; SMART AGRICULTURE</small>
+          <h3>AgroBolt Insight: Lightning-Fall Prediction and Soil Nitrate-Based Crop Advisory System</h3>
+          <p>Developed an IoT-based smart agriculture system using ESP32, sensors, React Native, and Firebase to monitor
+            soil and weather conditions. Implemented lightning detection, soil nitrate analysis, crop recommendation,
+            natural fertilizer recommendation, irrigation guidance, and weather alerts through a real-time dashboard.
+          </p>
+          <div class="tags">ESP32 · Sensors · React Native · Firebase</div>
+        </article>
+        <article>
+          <small>02 / MACHINE LEARNING</small>
+          <h3>Predictive Maintenance for Water Pressure Systems Using Machine Learning Without Sensors</h3>
+          <p>Designed a sensorless predictive maintenance approach to predict water pump failures using historical
+            operational data. Explored Random Forest, XGBoost, LightGBM, and feature engineering techniques for early
+            fault detection and downtime reduction.</p>
+          <div class="tags">Python · Random Forest · XGBoost · LightGBM</div>
+        </article>
+      </div>
+    </section>
+
+    <section id="education">
+      <p class="eyebrow">04 / EDUCATION</p>
+      <h2>Academic journey</h2>
+      <article>
+        <h3>B.Tech – Information Technology</h3>
+        <p>Kalasalingam Academy of Research and Education</p>
+        <!-- Add confirmed graduation year here -->
+      </article>
+    </section>
+
+    <section id="contact">
+      <p class="eyebrow">05 / CONTACT</p>
+      <h2>Let's build something.</h2>
+      <p>Open to software engineering internship opportunities.</p>
+      <a class="btn btn-pulse magnetic" href="mailto:nagulesh1305@gmail.com">Email me <span class="arrow"
+          aria-hidden="true">↗</span></a>
+      <p><a class="contact-link" href="mailto:nagulesh1305@gmail.com">nagulesh1305@gmail.com</a></p>
+      <!-- Add verified GitHub, LinkedIn and resume links here -->
+    </section>
+  </main>
+
+  <footer class="wrap">© <span id="year"></span> Nagulesh S · Developer portfolio</footer>
+</body>
+
+</html>
